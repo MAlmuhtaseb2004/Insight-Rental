@@ -1,4 +1,4 @@
-# CarRental
+# Insight-Rental
 
 A simple car rental web application with a React frontend and an Express backend.
 
